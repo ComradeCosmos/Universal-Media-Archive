@@ -29,7 +29,7 @@ cd universal-media-archive/backend
 pip install -r requirements.txt
 python app.py
 ```
-*Note: A Virtual Environment (`venv`) should ideally be used for installing dependencies.*
+*Note: Create your own virtual environment first with `python -m venv venv`. It is ignored by Git.*
 
 ### 3. Database Seeding (Optional)
 To populate the database with some starting media, run the seed script:
@@ -48,4 +48,4 @@ Then visit **http://localhost:3000** in your web browser.
 
 ---
 
-*This GitHub repository serves as the complete backup of the application including the customized local virtual environment (`venv`). Please consult the inner `universal-media-archive/README.md` for a complete breakdown of the MongoDB Schemas, API Endpoints, and extensive architectural documentation.*
+*This GitHub repository contains the complete application. Please consult the inner `universal-media-archive/README.md` for a complete breakdown of the MongoDB Schemas, API Endpoints, and extensive architectural documentation.*
